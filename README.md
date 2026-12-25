@@ -2,6 +2,8 @@
 
 An AI-powered event catering planning and recommendation system. First-semester graduation project (GP1), Information Systems, College of Computer and Information Sciences, IMSIU.
 
+> **This repository covers GP1 — the analysis and documentation phase.** It presents the problem, the process models, and the project plan. The actual system implementation is carried out in GP2, where the project will be built and further enhanced.
+
 ## Problem
 
 Planning catering for an event is largely manual. Customers browse caterers on their own, compare menus and prices by hand, and estimate how much food to order from personal judgment — which often leads to over-ordering and food waste, difficulty staying within budget, and dietary or allergy needs being recorded only as free-text notes.
@@ -34,4 +36,6 @@ The improved process, where the platform estimates quantities, filters by budget
 
 ## Status
 
-GP1 (analysis and initial design) is complete: problem definition, background studies, requirements gathering, the process models above, and a use case diagram. System design, implementation, and testing follow in GP2.
+**GP1 — Analysis and documentation (this repository): complete.** This stage covered the problem definition, background studies, requirements gathering, the As-Is and To-Be process models, the project plan (WBS and Gantt chart), and a use case diagram.
+
+**GP2 — Implementation (next stage): upcoming.** The next phase builds the actual system — detailed design, database, and interfaces — then develops, tests, and enhances Caterly based on the GP1 documentation. This repository will be expanded as GP2 progresses.
